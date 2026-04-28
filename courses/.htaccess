@@ -1,0 +1,2 @@
+# Prefer static redirect page over any leftover index.php (avoids 500 errors)
+DirectoryIndex index.html index.php
