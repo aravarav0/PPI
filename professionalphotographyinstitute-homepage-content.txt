@@ -1,0 +1,458 @@
+================================================================================
+PROFESSIONAL PHOTOGRAPHY INSTITUTE (PPI) — HOMEPAGE CONTENT INVENTORY
+Source: https://professionalphotographyinstitute.com/
+Captured: 2026-04-26
+Method: Full HTML document retrieved via HTTP (WordPress + Elementor; body
+        content is server-rendered, so it matches what a browser shows when
+        scrolled end-to-end). Markdown URL fetch used for cross-check.
+Note: A dedicated “browser MCP” tool was not available in this environment;
+      the HTML snapshot is equivalent for static/copy extraction on this site.
+================================================================================
+
+--- PAGE META & SEO ---
+Title: PPI Gurgaon - Professional Photography Institute 9818874375
+Meta description (summary): Photography courses in Gurgaon; 1-year diploma;
+  6-month professional photography & videography; studio + outdoor; limited
+  seats; lists skills (product, fashion, wedding, cinematic video, etc.).
+Canonical: https://professionalphotographyinstitute.com/
+Open Graph / Twitter: Same branding; og:image uses
+  …/wp-content/uploads/2025/04/ppi-logo-copy-2.png
+Organization (JSON-LD): “Professional Photography Institute”, tagline
+  “Learn & Earn Fast”, tel +919818874375, logo
+  …/wp-content/uploads/2022/12/ppi-new-logo-2023.png
+Article dates (schema): Published 2025-05-11; Modified 2026-04-19
+
+--- PRIMARY NAVIGATION (HEADER) ---
+• PPI Gurgaon → https://professionalphotographyinstitute.com/
+• Photography Courses → https://professionalphotographyinstitute.com/courses/
+    Submenu:
+    – 8 Sessions Foundation Course → …/8-days-basic-foundation-course/
+    – 16 Days Intermediate Photography Course → …/8-days-intermediate-photography-course/
+    – Ecommerce Photography Course → …/45-days-professional-lighting-course/
+    – 1 Month JewelleryPro Course → …/3-months-jewellery-pro-course/
+    – 3 Months Commercial Photography Course → …/3-months-professional-photography-course/
+    – 6 Months Weekend Course → …/6-months-weekend-course/
+    – 6 Month Professional Photography Course → …/6-month-professional-photography-course/
+    – 1 Year Diploma in Professional Photography → …/1-year-diploma-in-professional-photography/
+• Blog → https://professionalphotographyinstitute.com/blog/
+• Contact → https://professionalphotographyinstitute.com/contact/
+
+Logo: “Professional Photography Institute” (links home)
+  Image: …/wp-content/uploads/2025/04/ppi-logo-copy-2.png (width 250 in markup)
+
+Mobile: Hamburger menu (#dtr-menu-button), responsive header duplicates logo.
+
+--- SECTION: HERO / HOME (#home) ---
+H1 (combined headline + bullets + body):
+  • “Photography Courses in Gurgaon.”
+  • “Learn Professional Photography — Start Earning & Change Your Life in 6 Months”
+  • “1 Year Diploma in Professional Photography | 6 Months Professional Photography
+     and Videography Certificate Course | Studio + Outdoor Practical Training |
+     Limited Seats.”
+  • Book Free Demo Class
+  • Call / Whatsapp 9818874375 Now.
+
+Floating / inline CTAs:
+  • WhatsApp (fixed, bottom-right): pre-filled message
+      “Hi, I’m interested in joining your photography course. Please share full details.”
+      Link: https://wa.me/919818874375?text=Hi,%20I’m%20interested%20in%20joining%20your%20photography%20course.%20Please%20share%20full%20details.
+      Button label: “Chat” (with small image …/wp-content/uploads/2026/04/Untitled-design.png)
+  • Tel CTA: tel:+919818874375 — label “Call Now” (green button)
+
+Intro paragraph:
+  Demand for “complete visual creators”; training in professional photography,
+  drone videography, gimbal videography, video editing (including AI tools);
+  industries: ecommerce product & fashion, maternity, food, weddings, events,
+  real estate, YouTube, social media; brands hiring; job-ready and business-ready;
+  tagline: “make you an expert who can earn, not just learn.”
+
+Bullet benefits (checkmarks in UI):
+  • Placement Assistance for students enrolled in 6-month and 1-year courses
+  • Fees in Easy Installments.
+  • Support to start your own freelance career or photography studio
+  • Internship opportunities with reputed companies
+  • Camera & Computer Available for Training
+
+--- IMAGE CAROUSELS (ALT TEXT / ASSETS) ---
+Column 2 carousel:
+  – fashion photography class — …/2023/02/fashion-photography-class-300x225.jpg
+  – ppi building-2 — …/2022/12/ppi-building-2-300x250.png
+  – professional photography insittute gurugram - gimbal class — …/2026/04/professional-photography-insittute-gurugram-gimbal-class-300x200.jpg
+
+Column 3 carousel:
+  – diploma 1 year — …/2023/01/diploma-1-year-257x300.jpg
+  – ppi workshop partricipants copy — …/2022/12/ppi-workshop-partricipants-copy-300x161.jpg
+  – PPI-1 — …/2022/12/PPI-1.jpg
+  – ppi building-2 — …/2022/12/ppi-building-2-300x250.png
+
+--- SECTION: “Learn” SKILLS LIST ---
+Heading: “Learn”
+List:
+  Product Photography; Fashion Photography; Wedding Photography; Cinematic Video;
+  Candid Photography; Expert in Gimbal; Expert in Flash Photography; Drone Video;
+  Maternity Photography; Food Photography; Youtube & Reels Video;
+  Pre-wedding Video; Advertising Photography
+
+Animated headline (rotating): “Admission Open” / “Limited Seats”
+
+Business block:
+  “Business Hours 10 AM to 6 PM
+   Call +91-9818874375 (Phone & Whatsapp) / 9818958575 / 9999334202 /
+   Landline : 0124-4237063”
+
+Social (this block — note trailing slash on FB):
+  Facebook: https://www.facebook.com/ppigurgaon/
+  Youtube:  https://www.youtube.com/@ppimasterclass
+  Instagram: https://www.instagram.com/ppigurgaon/
+  Link titles: “Like on Facebook”, “Like on Youtube”, “Like on Instagram”
+
+Featured image (studio):
+  Links to full-size …/2022/12/ppi-building-2.png
+  Display image: …/2023/02/studio-krantz-floor-1-768x539.jpg (alt empty in HTML)
+
+--- SECTION: SPECIALIZED CERTIFICATE COURSES ---
+H2: “Specialized Certificate Courses”
+
+Course cards (each has icon, heading, “Includes” / “includes”, bullet list, CTA):
+
+1) 8 Days Basic Foundation Photography Certificate Course for Beginners
+   Includes:
+   – 8 Days / 2 hrs classes — 16 hrs; timing 11 AM to 1 PM
+   – Learn All Modes, Compositions, Lighting, Video
+   – Learn Portraits, Events, Travel, Landscapes, Wildlife
+   – Basic Photo Editing
+   – Join Anytime
+   Button: “Detail” → …/8-days-basic-foundation-course/
+
+2) 16 Days Intermediate Photography Certificate Course for Beginners.
+   Expert in Event Photography Short Term Course.
+   Includes:
+   – 16 Days / 2 hrs — 32 hrs; 11 AM to 1 PM
+   – Learn All Modes, Compositions, Lighting, Video
+   – Expert in Flash Photography for Events.
+   – Basic Photo Video Editing
+   – Shoot Like a Pro - Headshot, Events, Portfolio.
+   – Join Anytime
+   Button: “Detail” → …/8-days-intermediate-photography-course/
+
+3) One Month JewelleryPro Jewelry Photography, Videography, Photo Video Editing Course
+   includes:
+   – Weekdays 11 am to 2 pm classes
+   – Timing : 11 AM to 2 PM
+   – Jewellery Product and Fashion Shoot
+   – Ecommerce, Social Media Reels and Posts
+   – Join Anytime
+   Button: “Details” → …/3-months-jewellery-pro-course/
+
+4) One Month Ecommerce & Social Media Photography Videography & Editing Course for Beginners
+   Includes:
+   – Weekdays 11 am to 2 pm classes
+   – Timing : 11 AM to 2 PM
+   – Product and Fashion Photography, Videography, Photo Video Editing
+   – Ecommerce, Social Media Reels and Posts, Events Photography
+   – Join Anytime
+   Button: “Details” → …/45-days-professional-lighting-course/
+
+5) 3 Month Commercial Photography Videography AI Photo-Video Editing Certificate Course
+   - Beginners to Earning Level
+   Includes:
+   – Job Assistance / Studio Set up
+   – Learn Ecommerce Product and Fashion, Wedding, Pre-wedding, Events, Maternity
+   – Studio Lighting
+   – Flash and Gimbal Expert
+   – Photoshop and Adobe Premiere Pro Editing
+   – Hurry! Few Seats Left – Enroll Now Before It’s Full
+   Button: “Detail” → …/3-months-professional-photography-course/
+
+6) 6 Month Professional Photography Cinematic Video. AI Photo Video Editing
+   Full Time Certificate Course - Career Level
+   Includes:
+   – Job Assistance and Paid Internship
+   – Ecommerce, Wedding, Food, Fashion, Interior
+   – Drone Video, Flash and Gimbal Expert
+   – DaVinci Resolve, Photoshop, Adobe Premiere Pro, Graphic Designing
+   – Monday to Friday / 11 am to 2 pm.
+   – Hurry! Few Seats Left – Enroll Now Before It’s Full
+   Button: “Details” → …/6-month-professional-photography-course/
+
+7) 6 Month Weekends Professional Photographer Videographer Certificate Course
+   - Beginners to Earning Level - Monthly Fees
+   Includes:
+   – Saturday and Sunday
+   – Basic, Ecommerce, Events, Wedding, Corporate Photography
+   – Expert in Flash Photography and Gimbal
+   – Photo-Video Editing, Camera Available for Learning
+   – Hurry! Few Seats Left – Enroll Now Before It’s Full
+   Button: “Detail” → …/6-months-weekend-course/
+
+8) 1 Year Diploma in Professional Photography and Cinematic Video,
+   Photo Video Editing - Monthly Fees
+   Includes:
+   – Advance AI Photography and Editing
+   – Assured Placement / Paid Internship
+   – Session Starts From 18th May 2026
+   – Monday to Friday 11 am to 2 pm
+   – Hurry! Limited Seats – Enroll Now Before It’s Full
+   Button: “Detail” → …/1-year-diploma-in-professional-photography/
+
+--- SECTION: WHY CHOOSE PPI? (#about) ---
+Image: …/2022/12/ppi-registration-768x433.jpg (links to ppi-building-2.png)
+
+H2: “Why Choose PPI?”
+Sub: “Get familiar with us”
+
+Numbered points (H6 / small text):
+1. Forty Two years of global experience in Commercial, Corporate, Ecommerce,
+   fashion, Product, Industrial, Food, Maternity and Wedding Photography.
+2. Courses by Mr. Anil Krantz — faculty, photographer, designer, author;
+   42+ years; clients: Bata, Indian Airlines, Doordarshan, OCM, Digjam,
+   Siyaram, Gwalior, Graviera, Jiyajee Suitings; India and abroad.
+3. Practical and modern courses — “Learn and Earn” model.
+4. No need to buy a camera; institute provides high-end cameras and computers.
+5. Haryana registration: PSA/REG/GGN/LI-Ggn-III/0240492
+   GOVERNMENT OF INDIA MINISTRY OF LABOUR & EMPLOYMENT
+   LIN NO. 1-6456-1812-6
+6. 100% job assistance; internships and placement for 6-month and 1-year
+   course graduates in Gurugram.
+7. 100% satisfaction guarantee. Hundreds of satisfied students; testimonials available.
+
+--- SECTION: CONTACT (#contact) ---
+H2: “Contact Us!”
+Sub: “Institute Location, Classes Days & Timings”
+
+Image: …/2023/02/fashion-photography-class.jpg
+
+H6: “Our Location - Contact Us”
+Body:
+  Professional Photography Institute
+  (A Division of Krantz Publications)
+  1402, DLF Phase-4, Next to Cross Point Mall, Near Galleria Mkt, Sect-28,
+  Gurugram-122002. Nearest Metro Station : Iffco
+  Phones : Whatsapp : +91-9818874375 / Phone : +91-9818958575,
+  Landline : 0124-4237063 / +91-9999334202
+  Email : ppigurugram@gmail.com / exclusifpro@gmail.com
+
+H6: “Institute Timings : Weekdays & Weekends Classes Available”
+H5: “9.30 AM to 6 PM”
+
+Footer social links (URLs differ slightly from mid-page — capture both for redesign):
+  Facebook:   https://www.facebook.com/ppigurgaon  (no trailing slash)
+  Instagram:  https://www.instagram.com/ppigurgaon/
+  Youtube:    https://www.youtube.com/@exclusifworld
+  (Mid-page hero used @ppimasterclass for YouTube — inconsistency on live site.)
+
+--- PAGE ANCHOR IDS (for one-page nav / deep links) ---
+#home
+#about
+#contact
+
+--- TECH / INTEGRATIONS (for rebuild reference) ---
+WordPress 6.1.10; Theme: Modak (+ child); Elementor page builder; Contact Form 7;
+WPForms Lite (Elementor integration); All in One SEO; Google Site Kit
+(GTM-WJHJRLL, gtag GT-PBSC9X3); MonsterInsights present but “no tracking code set”;
+Favicon / touch icons under …/wp-content/uploads/2023/01/cropped-ppi-logo-copy-*.png
+
+--- OTHER SITE URLs DISCOVERED IN MARKUP ---
+Feed: https://professionalphotographyinstitute.com/feed/
+WP JSON: https://professionalphotographyinstitute.com/wp-json/
+Page JSON: …/wp-json/wp/v2/pages/5539
+
+================================================================================
+ALL COURSES MASTER NOTES (FROM INTERNAL FILE: photography course.txt)
+Purpose: Consolidated long-form curriculum notes for future website copy/design.
+================================================================================
+
+--- COURSE 1: 8 DAYS BASIC PHOTOGRAPHY COURSE (BEGINNER LEVEL) ---
+Positioning:
+  Start your photography journey with confidence; designed for complete beginners
+  using Mobile, DSLR, and Mirrorless.
+Duration:
+  - Total: 8 days
+  - Class time: 2 hours/day
+  - Mode: Practical + easy-to-understand teaching
+Core Learning:
+  - Camera fundamentals: mobile vs DSLR vs mirrorless, handling, settings
+  - Camera modes: Auto, Manual (M), Semi-auto (A/Av, S/Tv, P)
+  - Exposure: ISO, Shutter Speed, Aperture
+  - Metering: Evaluative/Matrix, Center Weighted, Spot
+  - Drive/focus basics: single shot, continuous, timer, AF basics
+  - Picture styles/color control: standard, portrait, landscape, tones
+  - Lenses/focal length: prime/zoom, wide/normal/telephoto
+  - Composition: rule of thirds, leading lines, symmetry, frame-within-frame,
+    fill-the-frame, background control
+  - Ambient light: hard/soft, direction, golden hour, indoor window light
+Practical Modules:
+  - Portrait, landscape, wildlife basics, travel, daily-life moments
+Who Should Join:
+  - Beginners, hobbyists, content creators, social media users
+Outcome:
+  - Camera confidence, practical settings use, creative light/composition, sharp
+    and visually strong photos
+
+--- COURSE 2: 16 DAYS INTERMEDIATE PHOTOGRAPHY COURSE ---
+Positioning:
+  Upgrade from basic to professional level; for part-time professional work.
+Duration/Structure:
+  - Total: 16 days
+  - Class time: 2 hours/day
+  - Structure: 8-day basic + 8-day advanced
+Includes:
+  - Complete 8-day basic module + advanced practical training
+Advanced Learning:
+  - Studio lighting: setup, light types/modifiers, classic portrait styles
+  - Flash photography: on/off-camera, S1/S2, indoor/outdoor creative flash
+  - Videography: settings, frame rate/resolution, cinematic intro, gimbal basics
+  - Basic editing: Lightroom/Photoshop basics, skin tone correction, video basics
+Practical Modules:
+  - Studio portrait, event basics, creative flash, indoor/outdoor shoots
+Who Should Join:
+  - Basic-level learners, freelancers, content creators, earning-focused learners
+Career Track:
+  - Event shoots, portrait/portfolio shoots, social content, freelance work
+Outcome:
+  - Handle camera+lighting+flash, shoot photo/video, deliver edited outputs,
+    start paid assignments
+
+--- COURSE 3: 1 MONTH PROFESSIONAL PHOTOGRAPHY COURSE ---
+Positioning:
+  Short-term earning-focused professional course.
+Duration:
+  - Total: 1 month
+  - Class time: 2 hours/day
+  - Mode: Practical + assignment-based
+Includes:
+  - Complete 8-day basic + advanced practical training
+Core Learning:
+  - Camera mastery (all modes/settings/exposure/focus/lenses)
+  - E-commerce product photography (white background, consistency workflow)
+  - Fashion photography (models, posing, indoor/outdoor lighting)
+  - Wedding/event basics (candid, low-light, function handling)
+  - Videography/content (social formats, cinematic basics, gimbal basics)
+  - Photo editing (Photoshop): correction, skin tone, product cleanup, retouching
+  - Video editing (Premiere Pro): timeline, transitions, sound, platform exports
+Practical Modules:
+  - E-commerce product, fashion portfolio, event/wedding, social video projects
+Who Should Join:
+  - Digital marketers, business owners, aspiring event photographers, creators
+Career Track:
+  - Product, fashion, wedding/event, social content, freelance editing
+Outcome:
+  - Confident professional shoots, client/brand content creation, professional
+    edits, start freelance work/business
+
+--- COURSE 4: 3 MONTHS COMMERCIAL PHOTOGRAPHY, VIDEOGRAPHY & EDITING (MODULE-1) ---
+Positioning:
+  Professional-level career program with strong commercial focus.
+Duration:
+  - Total: 3 months
+  - Class time: 3 hours/day
+  - Timing: 11:00 AM to 2:00 PM
+  - Batches: Weekdays (Mon-Fri) + Weekend (Sat-Sun)
+Structure:
+  - Complete basic + intermediate + professional practical training
+Core Learning:
+  - Complete camera mastery
+  - Studio photography (pro workflow, light types, portrait lighting styles)
+  - Flash (on/off-camera, S1/S2, creative techniques)
+  - Commercial photography (product/e-commerce, fashion, client workflows)
+  - Event/wedding coverage (candid, low-light, client handling)
+  - Videography basics (camera settings, frame rates, gimbal movements)
+  - Photo editing (retouch, color correction, product edits)
+  - Video editing (timeline, cuts, transitions, sound, export)
+Practical Modules:
+  - Studio portraits, product projects, fashion model shoots, event simulations,
+    editing assignments
+Who Should Join:
+  - Career-focused learners, beginners wanting full training, freelancers,
+    studio-aspirants, creators
+Career Track:
+  - Professional event photographer, product/e-commerce photographer, fashion
+    photographer, freelance videographer, photo/video editor
+Outcome:
+  - Run pro shoots confidently, handle studio/flash setups, deliver client-ready
+    outputs, begin freelance business
+
+--- COURSE 5: 6 MONTHS ADVANCED PHOTOGRAPHY, VIDEOGRAPHY & EDITING ---
+Positioning:
+  Advanced-level professional track beyond basics.
+Duration:
+  - Total: 6 months
+  - Class time: 3 hours/day
+  - Timing: 11:00 AM to 2:00 PM
+  - Batches: Weekdays + Weekend
+Includes:
+  - Complete 3-month Module-1 + advanced projects
+Advanced Learning:
+  - Advanced studio/creative lighting (multi-light, high-key/low-key)
+  - Product lighting for reflective subjects
+  - Advanced commercial workflow (e-commerce, fashion, jewellery)
+  - Advanced videography (cinematic techniques, gimbal control, ad/reel shooting)
+  - Professional editing (advanced retouching + color grading)
+  - Real project training (commercial, fashion, event, social)
+Career Track:
+  - Commercial photographer, fashion photographer, product/e-commerce specialist,
+    professional videographer, editor/content creator
+Outcome:
+  - Confident advanced shoots, commercial/brand project delivery, portfolio
+    strengthening, scale photography business
+
+--- COURSE 6: 1 YEAR PROFESSIONAL PHOTOGRAPHY & FILMMAKING (DIPLOMA PROGRAM) ---
+Positioning:
+  Full career diploma from beginner to industry-ready professional.
+Duration:
+  - Total: 1 year
+  - Class time: 3 hours/day
+  - Timing: 11:00 AM to 2:00 PM
+  - Batches: Weekdays + Weekend
+Includes:
+  - Complete 6-month advanced course + higher specialization
+Master-Level Learning:
+  - Master photography (product, fashion, advertising, wedding/events)
+  - Professional filmmaking (cinematography, storytelling, shot planning)
+  - Ad film/social media production and direction basics
+  - Advanced post-production (high-end retouching, cinematic edit, color grading)
+  - Business/freelancing (client acquisition, pricing, project handling, branding)
+  - Industry projects (commercial shoots, campaigns, events, ad content)
+Career Track:
+  - Professional photographer, cinematographer/filmmaker, wedding specialist,
+    commercial/advertising photographer, content creator, freelancer, studio owner
+Outcome:
+  - Professional industry-level execution, independent project handling, strong
+    portfolio + client base, full-time career/business readiness
+
+--- COURSE 7: 1 MONTH JEWELLERY PHOTOGRAPHY, VIDEOGRAPHY & EDITING ---
+Positioning:
+  Specialized jewellery business + high-end product photography course.
+Duration:
+  - Total: 1 month
+  - Class time: 2 to 3 hours/day
+  - Mode: Practical + project-based
+Core Learning:
+  - Jewellery photography: gold/diamond/gemstone lighting, reflection control,
+    white + creative backgrounds, macro detail capture
+  - Advanced lighting: reflectors/diffusers/light tents, highlight/shadow control
+  - Jewellery videography: product reels, smooth motion, sparkle-focused lighting
+  - High-end retouching: dust cleanup, polish look, color correction, workflow
+  - Video editing: branding, transitions, music, exports for web/social/ads
+Practical Modules:
+  - Real jewellery shoots, catalog white background, creative setups, social reels
+Who Should Join:
+  - Jewellery business owners, product photographers, editors, brand social teams
+Career/Business Track:
+  - In-house jewellery shooting, jewellery product photographer, social content
+    creation, retouching/editing services
+Outcome:
+  - Professional jewellery photo/video creation with commercial-ready finishing
+
+--- NOTES / CLEANUP FLAGS FROM SOURCE DOCUMENT ---
+- Source text appears to include a few generated-chat lines and placeholders;
+  these are intentionally excluded from curriculum sections above.
+- Some encoding artifacts appeared in source (example: replacement character
+  between time ranges). They were normalized to plain ASCII wording.
+- This section reflects internal long-form course draft copy, not only the live
+  homepage cards.
+
+================================================================================
+END OF HOMEPAGE INVENTORY (subpages: /courses/, /blog/, /contact/, and each
+course URL contain additional copy not duplicated here).
+================================================================================
