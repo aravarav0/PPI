@@ -128,3 +128,26 @@ if (curriculumCards.length) {
   window.addEventListener("hashchange", highlightCurriculumFromHash);
   highlightCurriculumFromHash();
 }
+
+const revealTargets = document.querySelectorAll(
+  ".hero, .section, .course-card, .review-card, .detail-card, .curriculum-card, .feature-card, .social-ribbons"
+);
+
+if (revealTargets.length && "IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("reveal-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.16, rootMargin: "0px 0px -40px 0px" }
+  );
+
+  revealTargets.forEach((element) => {
+    element.classList.add("reveal-on-scroll");
+    revealObserver.observe(element);
+  });
+}

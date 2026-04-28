@@ -477,6 +477,65 @@ h2 { font-size: clamp(24px, 3vw, 34px); }
   text-decoration: underline;
 }
 
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.reveal-on-scroll.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.social-ribbons {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 25;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.social-ribbon {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  color: #fff;
+  border-radius: 12px 0 0 12px;
+  min-height: 42px;
+  box-shadow: 0 8px 18px rgba(10, 20, 40, 0.2);
+  transform: translateX(126px);
+  transition: transform 0.25s ease;
+}
+
+.social-ribbon:hover,
+.social-ribbon:focus-visible {
+  transform: translateX(0);
+}
+
+.social-ribbon__icon {
+  width: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.social-ribbon__text {
+  padding: 0 12px 0 0;
+  font-size: 0.86rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.social-ribbon--instagram { background: linear-gradient(135deg, #f56040, #d62976, #5851db); }
+.social-ribbon--youtube { background: #ff0033; }
+.social-ribbon--facebook { background: #1877f2; }
+
 .popup-overlay {
   position: fixed;
   inset: 0;
@@ -636,4 +695,7 @@ h2 { font-size: clamp(24px, 3vw, 34px); }
   .feature-grid, .courses-grid, .reviews-grid { grid-template-columns: 1fr; }
   .featured-courses { grid-template-columns: 1fr; }
   .curriculum-grid { grid-template-columns: 1fr; }
+  .social-ribbon {
+    transform: translateX(112px);
+  }
 }
