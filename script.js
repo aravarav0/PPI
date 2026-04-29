@@ -129,8 +129,9 @@ if (curriculumCards.length) {
   highlightCurriculumFromHash();
 }
 
+/* Fixed UI must not use scroll-reveal (would override transform / trap opacity below threshold). */
 const revealTargets = document.querySelectorAll(
-  ".hero, .section, .course-card, .review-card, .detail-card, .curriculum-card, .feature-card, .social-ribbons"
+  ".hero, .section, .course-card, .review-card, .detail-card, .curriculum-card, .feature-card"
 );
 
 if (revealTargets.length && "IntersectionObserver" in window) {
